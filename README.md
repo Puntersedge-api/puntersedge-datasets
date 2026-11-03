@@ -7,7 +7,7 @@ Free monthly samples of the [PuntersEdge](https://puntersedge.online) Australian
 |---|---|---|---|---|
 | [September 2026](releases/2026-09/README.md) | 6,274 | 234,230 | TAB, Ladbrokes, PointsBet, BetRight, TABtouch | [Parquet](https://puntersedge.online/datasets/au-racing-closing-lines/2026-09/au-racing-closing-lines-2026-09.parquet) · [CSV](https://puntersedge.online/datasets/au-racing-closing-lines/2026-09/au-racing-closing-lines-2026-09.csv.gz) |
 
-Last checked against the site on 2026-10-05.
+Last checked against the site on 2026-11-03.
 <!-- releases:end -->
 
 Each release holds the opening and closing fixed win prices for Australian thoroughbred, harness and greyhound races at a set of bookmakers, one row per race, runner and bookmaker, with the finishing position where one was published. Every closing price was observed within 300 seconds of the advertised start. Each release's two data files and their checksums are also attached to the matching [GitHub release](https://github.com/Puntersedge-api/puntersedge-datasets/releases). The page with every release, checksums and the column reference is [puntersedge.online/datasets](https://puntersedge.online/datasets); the machine-readable catalogue is [/datasets.json](https://puntersedge.online/datasets.json).
